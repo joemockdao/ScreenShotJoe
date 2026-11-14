@@ -66,16 +66,21 @@ A complete App Store deck, made with ScreenShotJoe for **[SleepRec](https://apps
 
 * **Device mockups** for iPhone 17 / 17 Pro Max / 16 / 15, iPhone Duo, iPad, Pixel 8 Pro, generic Android phones and tablets, MacBook and Windows PC, in realistic, clay or minimal style, with optional 3D tilt.
 * **Backgrounds**: solid, linear or radial gradient, split color or image, with overlays and decorative patterns.
-* **Headlines and subtitles** with automatic line wrapping, a free-position text block, a bubble card and other text effects.
+* **Headlines and subtitles** with automatic line wrapping, a free-position text block, a bubble card and other text effects. **Adaptive text** shrinks the headline (down to 70%) only in the languages where it would run past 3 lines, so long translations such as German or French still fit.
+* **Clean status bar**: the status bar of iPhone and iPad screenshots is redrawn the way Apple shows it in its own marketing material (9:41, full signal and battery).
 * **Extras**: floating trust badges and rating cards, a hero feature list, and a magnified detail of the screenshot.
-* **Multi-device layouts**: single, dual or triple devices in one image, and panoramic sets that span several screenshots.
+* **Multi-device layouts**: single, dual or triple devices in one image, and panoramic sets that span several screenshots. Panoramas no longer need a source image: link consecutive slides and one continuous gradient background flows across them, staying in sync as you edit.
 * **12 content languages** (English, Italian, German, French, Spanish, Portuguese, Japanese, Korean, Chinese, Arabic, Greek, Russian), each with its own texts and, optionally, its own screenshots, plus on-device translation.
 One deck, every language — headlines and localized screenshots for each market:
 
 ![The same screenshot in English, Italian, German and Chinese](screenshots/languages.png)
 
 * **Exact export sizes** for the App Store (iPhone, iPad, Mac, Apple TV, Apple Vision Pro, Apple Watch) and Google Play, as PNG, JPEG or ZIP. A `fastlane` folder layout is available for automated uploads.
-* **Store readiness check** that flags missing sizes, wrapping problems, low contrast and untranslated copy before you export.
+* **Store readiness check** that flags missing sizes, wrapping problems, low contrast and untranslated copy before you export, including text that overflows in any language (for example "DE: 3, 5"), with a click to jump to the slide.
+* **Search result preview**: see your first screenshots next to your app name and subtitle exactly as an App Store search result shows them on an iPhone, in light or dark, to check that your headline is readable at that size.
+* **Compare with competitors**: pull the public App Store screenshots of competing apps and view them side by side with your own deck.
+* **A/B variants**: duplicate a project as variant B, C… to test a different headline or style without touching the original.
+* **Automatic updates**: the app checks for new versions and updates itself (via Sparkle, from this repository's releases). Crash reports, if any, stay on your Mac.
 * **Store listing text** (name, subtitle, keywords, description and more) per language, saved with the project.
 * **Templates and art directions** to restyle a whole deck in one click, with full undo/redo.
 
@@ -89,18 +94,18 @@ ScreenShotJoe can be driven by AI agents through a local [MCP](https://modelcont
 ## 💻 Requirements
 
 * macOS 15 (Sequoia) or later, on Apple silicon or Intel.
-* App interface in English and Italian.
+* App interface in English, Italian, German, French, Spanish, Japanese and Simplified Chinese.
 
 ## 📦 Install
 
-1. Download `ScreenShotJoe-1.0.dmg` from the [latest release](https://github.com/joemockdao/ScreenShotJoe/releases/latest).
+1. Download `ScreenShotJoe-1.1.dmg` from the [latest release](https://github.com/joemockdao/ScreenShotJoe/releases/latest).
 2. Open the disk image and drag **ScreenShotJoe** to **Applications**.
 3. Launch it from Applications.
 
 To verify the download (optional), put the `.sha256` file next to the disk image and run:
 
 ```bash
-shasum -a 256 -c ScreenShotJoe-1.0.dmg.sha256
+shasum -a 256 -c ScreenShotJoe-1.1.dmg.sha256
 ```
 
 ## 💬 Feedback
