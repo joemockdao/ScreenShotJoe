@@ -49,14 +49,16 @@ You can also let your own AI agent (Claude Code, Codex, Cursor and more) build t
 
 ---
 
-## 🆕 What's new in 1.2
+## 🆕 What's new in 1.3
 
-* **Enlarged card**: crop any part of your app's interface and show it enlarged in front of the device, right where it sits on screen, so the key detail is readable even in search results.
-* **Adapt to other languages**: choose the crop once and ScreenShotJoe finds the same area in the screenshots of your other languages, even when longer text moves or stretches it. Right-to-left layouts are supported, and you can still fine-tune each language.
-* **Wrong screen warning**: while adapting a crop, the app tells you when a screenshot looks like a different screen, or has a dialog open.
-* **Wrong language warning**: the store readiness check reads the text in your localized screenshots, on your Mac, and flags the ones that show another language. One click takes you there.
-* **AI agents** can do all of this too: set the enlarged card, adapt its crop to every language, and get the wrong screen and wrong language warnings.
-* **Fixes**: more accurate iPad screen corners, so the status bar is no longer cut off, and no more smeared text at the bottom of screenshots without a Home indicator.
+* **15 fonts included**, plus a new font picker: search by name, see every font in its own style, use the fonts installed on your Mac, or import your own TTF, OTF and TTC files. The app warns you when a slide uses a font that is not available.
+* **Drag directly on the canvas**: move the headline, callouts and the magnifier with magnetic snapping to the center, thirds, safe area and other elements. Hold ⌘ to turn snapping off.
+* **Menus and keyboard shortcuts**: a new Slide menu, ⌘1–7 for the panels, ⌥⌘←/→ to change slide, ⌘E to export and more.
+* **AI agents can do almost everything you can do in the app**, with 17 new tools: fonts, background images, panoramas, Brand Kit, personal templates, device groups, linked folders, App Preview videos, competitor search and project management.
+* **Fixes**: "Link folder" suggests which screenshot goes on which slide again, ⌘⌫ while typing no longer deletes the slide, and "Duplicate slide" copies everything.
+
+> [!IMPORTANT]
+> **Updating from 1.2 or earlier?** Poppins, Montserrat, Roboto, Open Sans, Lato, Nunito, Raleway, DM Sans, Oswald and Playfair Display used to fall back to the system font when they were not installed on your Mac. Slides that use them may now look different: check the line breaks before exporting again.
 
 See the [release notes](https://github.com/joemockdao/ScreenShotJoe/releases) for earlier versions.
 
@@ -80,10 +82,14 @@ A complete App Store deck, made with ScreenShotJoe for **[SleepRec](https://apps
 * **Device mockups** for iPhone 17 / 17 Pro Max / 16 / 15, iPhone Duo, iPad, Pixel 8 Pro, generic Android phones and tablets, MacBook and Windows PC, in realistic, clay or minimal style, with optional 3D tilt.
 * **Backgrounds**: solid, linear or radial gradient, split color or image, with overlays and decorative patterns.
 * **Headlines and subtitles** with automatic line wrapping, a free-position text block, a bubble card and other text effects. **Adaptive text** shrinks the headline (down to 70%) only in the languages where it would run past 3 lines, so long translations such as German or French still fit.
+* **15 fonts included**, from Inter and Manrope to Playfair Display, plus the fonts on your Mac and any TTF, OTF or TTC file you import.
+* **Direct editing on the canvas**: drag text, callouts and the magnifier, with magnetic snapping and alignment guides.
+* **Brand Kit**: save your palette, typography and device finish once, then apply them to a slide or the whole deck.
 * **Clean status bar**: the status bar of iPhone and iPad screenshots is redrawn the way Apple shows it in its own marketing material (9:41, full signal and battery).
 * **Extras**: floating trust badges and rating cards, a hero feature list, and a magnified detail of the screenshot, as a small lens or as a large **enlarged card** in front of the device whose crop adapts to every language.
 * **Multi-device layouts**: single, dual or triple devices in one image, and panoramic sets that span several screenshots. Panoramas no longer need a source image: link consecutive slides and one continuous gradient background flows across them, staying in sync as you edit.
 * **12 content languages** (English, Italian, German, French, Spanish, Portuguese, Japanese, Korean, Chinese, Arabic, Greek, Russian), each with its own texts and, optionally, its own screenshots, plus on-device translation.
+
 One deck, every language — headlines and localized screenshots for each market:
 
 ![The same screenshot in English, Italian, German and Chinese](screenshots/languages.png)
@@ -92,6 +98,8 @@ One deck, every language — headlines and localized screenshots for each market
 * **Store readiness check** that flags missing sizes, wrapping problems, low contrast, untranslated copy and screenshots in the wrong language before you export, including text that overflows in any language (for example "DE: 3, 5"), with a click to jump to the slide.
 * **Search result preview**: see your first screenshots next to your app name and subtitle exactly as an App Store search result shows them on an iPhone, in light or dark, to check that your headline is readable at that size.
 * **Compare with competitors**: pull the public App Store screenshots of competing apps and view them side by side with your own deck.
+* **App Preview videos**: place a screen recording inside a slide and export an `.mp4` in the App Store format, one per language.
+* **Linked folder**: connect the folder where your captures are saved (for example the output of `fastlane snapshot`) and the slides update when the files change.
 * **A/B variants**: duplicate a project as variant B, C… to test a different headline or style without touching the original.
 * **Automatic updates**: the app checks for new versions and updates itself (via Sparkle, from this repository's releases). Crash reports, if any, stay on your Mac.
 * **Store listing text** (name, subtitle, keywords, description and more) per language, saved with the project.
@@ -101,6 +109,7 @@ One deck, every language — headlines and localized screenshots for each market
 
 ScreenShotJoe can be driven by AI agents through a local [MCP](https://modelcontextprotocol.io) server: the agent imports screenshots, writes and translates headlines, applies a style, reviews the result and exports, while every change appears live in the app and can be undone with ⌘Z.
 
+* Agents can use almost every function of the app: device mockups, backgrounds, panoramas, fonts, Brand Kit, templates, device groups, callouts, App Preview videos, store checks and export. Deleting a project requires its exact name and moves the file to the Trash.
 * Turn it on in **Settings → AI agents**, which shows a ready-made configuration for Claude Code, Codex, OpenCode, Antigravity, Gemini CLI, Cursor, VS Code, Claude Desktop and other MCP clients.
 * Share a folder with agents (for example your app's `fastlane` folder) to let them import from it and export straight into it.
 
@@ -111,14 +120,14 @@ ScreenShotJoe can be driven by AI agents through a local [MCP](https://modelcont
 
 ## 📦 Install
 
-1. Download `ScreenShotJoe-1.2.dmg` from the [latest release](https://github.com/joemockdao/ScreenShotJoe/releases/latest).
+1. Download `ScreenShotJoe-1.3.dmg` from the [latest release](https://github.com/joemockdao/ScreenShotJoe/releases/latest).
 2. Open the disk image and drag **ScreenShotJoe** to **Applications**.
 3. Launch it from Applications.
 
 To verify the download (optional), put the `.sha256` file next to the disk image and run:
 
 ```bash
-shasum -a 256 -c ScreenShotJoe-1.2.dmg.sha256
+shasum -a 256 -c ScreenShotJoe-1.3.dmg.sha256
 ```
 
 ## 💬 Feedback
@@ -149,6 +158,8 @@ Found a bug or have an idea? Please open an [issue](https://github.com/joemockda
 ScreenShotJoe is free to download and use, for personal and commercial projects. The screenshots and images you create with it are yours.
 
 You may not redistribute, sell or modify the app, or reverse engineer it. The source code is private; this repository hosts precompiled releases only.
+
+The included fonts belong to their authors and are distributed under their own open licenses (SIL Open Font License), which are included in the app.
 
 ScreenShotJoe is provided "as is", without warranty of any kind. The author is not liable for any damage arising from its use.
 
